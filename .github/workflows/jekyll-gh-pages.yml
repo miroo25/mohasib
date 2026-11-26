@@ -40,7 +40,7 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           # غيّر ./dist إلى ./build أو ./out إذا كان مشروعك يخرج ملفاته هناك
-          path: "./dist"
+          path: "./build"
 
   deploy:
     environment:
